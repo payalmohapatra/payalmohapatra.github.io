@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Payal Mohapatra · Adaptive machine learning</title>
+  <meta name="description" content="Payal Mohapatra is a staff research scientist at Arm studying how multimodal systems decide what to sense, how much computation to use, and when to act.">
+  <link rel="canonical" href="https://www.payalmohapatra.me/">
+  <script src="assets/js/journal.js"></script>
+  <link rel="stylesheet" href="assets/css/journal.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@24,500;24,600&amp;display=swap">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="folio-bar">
+    <div class="folio-width">
+      <button type="button" class="section-toggle" hidden aria-label="Section menu" aria-expanded="false" aria-controls="section-links">
+        <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H14"/></svg>
+        <span>About me</span>
+      </button>
+      <nav aria-label="Main navigation" id="section-links">
+        <a href="#about" aria-current="location">About me</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Recognition</a>
+        <a class="beyond-link" href="beyond_academics/index.html">Beyond academics</a>
+      </nav>
+      <div class="appearance">
+        <button class="theme-button" hidden type="button" aria-label="Choose appearance" aria-expanded="false" aria-controls="appearance-menu">
+          <svg class="day-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+          <svg class="night-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M11 3a9 9 0 1 0 10 10A7.2 7.2 0 0 1 11 3Z"/></svg>
+        </button>
+        <div id="appearance-menu" role="group" aria-label="Appearance" hidden>
+          <button type="button" data-paint="light" aria-pressed="false">Light · Oxford</button>
+          <button type="button" data-paint="dark" aria-pressed="false">Dark · Burgundy</button>
+          <button type="button" data-paint="auto" aria-pressed="true">System</button>
+          <button type="button" class="fig-toggle" aria-pressed="true">Paper figures</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="folio-width">
+    <section id="about" aria-labelledby="name">
+      <div class="profile-aside">
+        <div class="portrait">
+          <img src="assets/images/sunset.webp" width="1350" height="1800" alt="Payal Mohapatra smiling on a dock at sunset">
+        </div>
+        <div class="contacts" role="group" aria-label="Profiles and email">
+          <a href="https://scholar.google.com/citations?user=7ukGcz0AAAAJ&amp;hl=en" aria-label="Google Scholar">
+            <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M0 10.5 12 1l12 9.5-4.3 3.4a8 8 0 0 0-15.4 0Z"/>
+              <circle cx="12" cy="16" r="6.6"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/payal-mohapatra/" aria-label="LinkedIn">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="1" y="1" width="22" height="22" rx="2.5"/>
+              <g fill="var(--paper)">
+                <circle cx="6.2" cy="6.1" r="1.8"/>
+                <path d="M4.6 9.2h3.2V20H4.6zM10 9.2h3.1v1.5a3.7 3.7 0 0 1 3.3-1.8c3 0 4 1.9 4 4.9V20h-3.3v-5.6c0-1.6-.3-2.7-1.8-2.7-1.6 0-2 1.2-2 2.8V20H10z"/>
+              </g>
+            </svg>
+          </a>
+          <a href="https://x.com/themishtimoi" aria-label="X (Twitter)">
+            <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="currentColor">
+              <path fill-rule="evenodd" d="M1 2h6.8l5.3 7.1L19.2 2h2.6l-7.5 8.7L23 22h-6.8l-5.8-7.7L3.8 22H1.2l8-9.3ZM4.5 3.8l12.6 16.4h2.4L6.9 3.8Z"/>
+            </svg>
+          </a>
+          <a href="mailto:payal.mohapatra@arm.com" aria-label="Email Payal">
+            <svg aria-hidden="true" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+              <rect x="2" y="4.5" width="20" height="15" rx="2.3"/>
+              <path d="m3 6 9 7 9-7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="intro">
+        <h1 id="name">Payal Mohapatra</h1>
+        <div class="role-line">Staff research scientist, <a href="https://www.arm.com/">Arm</a></div>
+        <p><span class="greeting">Hi, I’m Payal!<button type="button" class="sound" hidden aria-label="Hear Payal pronounce her name" aria-controls="pronunciation" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm13 0a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/></svg>
+        </button></span><audio id="pronunciation" controls preload="none" src="files/name_pronounce.mp3"></audio> I study how multimodal systems decide what to sense, how much to compute, and when to act under real-world constraints. I recently contributed to the research on Arm’s <a href="https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard">Model Hardware Standard (MHS)</a>, a collaboration with Anthropic and HHMI Janelia. Our goal is to give AI agents a common interface for operating fleets of devices, from temperature sensors to robotic arms, a key enabler of physical intelligence. My current research focuses on scalable and efficient methods for multimodal systems and workloads as large-scale AI serving expands beyond conversations and code generation.</p>
+        <p>These questions are inspired by my PhD research in Computer Engineering at Northwestern University, where I developed methods for multimodal learning with limited data and compute. My collaborators and I demonstrated our algorithms on the factory floors at Boeing and John Deere, using wearables to <a href="https://doi.org/10.1093/pnasnexus/pgae421">predict physical fatigue</a> in manufacturing workers. I spent two wonderful summers (’23 and ’24) at Meta Reality Labs working on spatial audio for <a href="https://www.meta.com/blog/meta-connect-2026-everything-we-announced/">hearing enhancement</a> and another (’25) at MERL exploring vision-based vital sign monitoring. My dissertation received Northwestern’s <a href="https://www.mccormick.northwestern.edu/electrical-computer/news-events/news/articles/2026/2026-ece-annual-award-winners.html">Best Computer Engineering PhD Thesis Award</a>, and I was named an <a href="https://risingstars-eecs.mit.edu/participants/payal-mohapatra/">EECS Rising Star</a> in 2024 and an <a href="https://mlcommons.org/2026/05/2026-rising-stars/">MLCommons Rising Star</a> in 2026.</p>
+        <p>Before my PhD, I led a more hardware-focused life as a design engineer on the consumer electronics team at Analog Devices, where I helped tape out two chips. Earlier, at IIT Madras, I designed a wrist sensor and wrote the on-device algorithms to measure heart rate reliably across a range of skin tones. Today, my research questions are a product of my broad experience in hardware design, signal processing, and machine learning. I’m always happy to <a href="mailto:payal.mohapatra@arm.com">talk research</a> or trade coffee recommendations.</p>
+      </div>
+    </section>
+    <section id="news" aria-labelledby="news-heading">
+      <div class="section-top"><h2 id="news-heading">News</h2></div>
+      <div class="scrollable-timeline" role="region" aria-labelledby="news-heading" tabindex="0">
+        <ul class="brief-list">
+          <li><time datetime="2026-12">Dec 2026</time> <div>Our papers <em><a href="https://arxiv.org/abs/2610.07466">SemARC</a></em>, <em><a href="https://arxiv.org/abs/2610.07499">CARAT</a></em>, and <em><a href="https://arxiv.org/abs/2610.16147">BARTER</a></em> accepted at ICLR 2027!</div></li>
+          <li><time datetime="2026-11">Nov 2026</time> <div>Our paper <em><a href="https://bashlab.github.io/chord_project/">CHORD: Multi-resolution Compression for Multimodal Time Series</a></em> accepted at AAAI 2027</div></li>
+          <li><time datetime="2026-10">Oct 2026</time> <div>Submitted our paper on agentic operations across large fleets of physical sensors to MLSys</div></li>
+          <li><time datetime="2026-09">Sept 2026</time> <div>Our paper <em><a href="https://neurips.cc/virtual/2026/poster/152952">Attention Drift: What Auto-Regressive Speculative Decoding Models Learn</a></em> accepted at NeurIPS 2026 main track</div></li>
+          <li><time datetime="2026-04">April 2026 <span aria-hidden="true">🏆</span></time> <div>Selected as ML and Systems Rising Star by <a href="https://mlcommons.org/2026/05/2026-rising-stars/">ML Commons</a>.</div></li>
+          <li><time datetime="2025-03">March 2025</time> <div>New work on <em><a href="https://arxiv.org/abs/2604.08971">Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference</a></em> released!</div></li>
+          <li><time datetime="2025-11">Nov 2025</time> <div>Our paper <em><a href="https://arxiv.org/abs/2601.21289">TimeSliver: Symbolic-Linear Decomposition for Explainable Time-series Classification</a></em> is accepted at ICLR 2026.</div></li>
+          <li><time datetime="2025-11">Nov 2025 <span aria-hidden="true">🌟</span></time> <div>Our paper <em>Phase-driven Generalizable Representation Learning for Nonstationary Time Series Classification</em> accepted at TMLR 2025 and TS4H Workshop at NeurIPS 2025 as a spotlight (top 9%).</div></li>
+          <li><time datetime="2025-10">Oct 2025</time> <div>Received <em>Terminal Year Fellowship</em> at Northwestern University</div></li>
+          <li><time datetime="2025-10">Oct 2025</time> <div><a href="https://www.youtube.com/watch?v=Ynjroddc8Kw">Invited talk</a> at the <em>Real-time Communications Conference and Expo</em> at Illinois Institute of Technology</div></li>
+          <li><time datetime="2025-09">Sept 2025 <span aria-hidden="true">🌟</span></time> <div>Our paper <em>MAESTRO: Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series</em> accepted at NeurIPS 2025 as a spotlight (top 3%)</div></li>
+          <li><time datetime="2025-06">June 2025</time> <div>Interning with Mitsubishi Electric Labs (MERL), Boston, MA as a Research Scientist. Reach out if you are here and want to collaborate (or just catch up over coffee <span aria-hidden="true">☕</span>)</div></li>
+          <li><time datetime="2025-05">May 2025</time> <div>Our paper <em>Can LLMs Understand Unvoiced Speech? Exploring EMG-to-Text Conversion with LLMs</em> accepted at ACL Main Conference</div></li>
+          <li><time datetime="2025-04">April 2025</time> <div>Speaker at <a href="https://codex.northwestern.edu/program/lightning-talks/">CoDEX symposium</a>, Northwestern University</div></li>
+          <li><time datetime="2024-12">Dec 2024 <span aria-hidden="true">🏃‍♀️</span></time> <div>Successfully passed my PhD Prospectus examination</div></li>
+          <li><time datetime="2024-10">Oct 2024 <span aria-hidden="true">📰</span></time> <div>Our paper <em>Wearable Network for Multi-Level Physical Fatigue Prediction in Manufacturing Workers</em> accepted in PNAS Nexus. Featured by <a href="https://www.mccormick.northwestern.edu/news/articles/2024/10/improving-the-occupational-health-of-manufacturing-workers/">Northwestern Engineering</a>, <a href="https://www.popsci.com/technology/worker-fatigue-sensors/">PopSci</a>, and other outlets</div></li>
+          <li><time datetime="2024-08">Aug 2024 <span aria-hidden="true">🏆</span></time> <div>Selected as EECS Rising Star 2024. Invited to MIT workshop (<a href="https://www.mccormick.northwestern.edu/computer-science/news-events/news/articles/2024/phd-student-payal-mohapatra-selected-for-eecs-rising-stars-workshop.html">article</a>)</div></li>
+          <li><time datetime="2024-06">June 2024</time> <div>Started summer internship with Meta Reality Labs as a Research Scientist</div></li>
+          <li><time datetime="2024-06">June 2024</time> <div>Our paper <em>Missingness-resilient Video-enhanced Multimodal Disfluency Detection</em> accepted for oral presentation at InterSpeech 2024</div></li>
+          <li><time datetime="2024-02">Feb 2024</time> <div>Internship work with Meta Reality Labs on <em>Non-verbal Hands-free Control for Smart Glasses using Teeth Clicks</em> now <a href="https://arxiv.org/abs/2408.11346">live</a></div></li>
+          <li><time datetime="2023-10">Oct 2023</time> <div>Collaborating with Meta Reality Labs Audio Research group as part-time student researcher</div></li>
+          <li><time datetime="2023-07">July 2023</time> <div>Our paper <em>Effect of Attention and Self-Supervised Speech Embeddings on Non-Semantic Speech Tasks</em> accepted at ACM Multimedia 2023 Grand Challenges Track</div></li>
+          <li><time datetime="2023-06">June 2023</time> <div>Interning with Meta Reality Labs, Redmond, WA as a Research Scientist. Reach out if you are here and want to collaborate (or just catch up over coffee <span aria-hidden="true">☕</span>)</div></li>
+          <li><time datetime="2023-02">Feb 2023</time> <div>Our paper <em>Efficient Stuttering Event Detection using Siamese Networks</em> accepted at ICASSP 2023</div></li>
+          <li><time datetime="2023-02">Feb 2023</time> <div>Secured third place in <em>e-Prevention Challenge</em> at ICASSP 2023. Invited to present <em>Person Identification with Wearable Sensing using Missing Feature Encoding and Multi-Stage Modality Fusion</em></div></li>
+        </ul>
+      </div>
+    </section>
+    <section id="publications" aria-labelledby="papers-heading">
+      <div class="section-top" id="selected-papers">
+        <h2 id="papers-heading">Selected publications</h2>
+        <a class="scholar-link" href="https://scholar.google.com/citations?user=7ukGcz0AAAAJ&amp;hl=en">Complete list on Google Scholar <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="topics" role="group" aria-label="Filter publications by one topic at a time" hidden>
+        <div class="topic-group" role="group" aria-labelledby="goals-label">
+          <span id="goals-label">Design goals</span>
+          <div class="topic-options">
+            <button type="button" data-topic="efficiency" aria-pressed="false">Efficiency</button>
+            <button type="button" data-topic="robustness" aria-pressed="false">Robustness</button>
+            <button type="button" data-topic="adaptivity" aria-pressed="false">Adaptivity</button>
+          </div>
+        </div>
+        <div class="topic-group" role="group" aria-labelledby="modalities-label">
+          <span id="modalities-label">Modalities &amp; data</span>
+          <div class="topic-options">
+            <button type="button" data-topic="multimodal" aria-pressed="false">Multimodal</button>
+            <button type="button" data-topic="time-series" aria-pressed="false">Time series</button>
+            <button type="button" data-topic="speech" aria-pressed="false">Audio &amp; speech</button>
+          </div>
+        </div>
+        <div class="topic-group" role="group" aria-labelledby="applications-label">
+          <span id="applications-label">Application domains</span>
+          <div class="topic-options">
+            <button type="button" data-topic="health" aria-pressed="false">Health</button>
+            <button type="button" data-topic="wearables" aria-pressed="false">Wearables</button>
+            <button type="button" data-topic="language-models" aria-pressed="false">Language models</button>
+          </div>
+        </div>
+        <div class="filter-summary" hidden>
+          <span class="filter-status" role="status" id="paper-status"></span>
+          <button type="button" class="clear-topics">Show all papers</button>
+        </div>
+      </div>
+      <!-- List each paper once, newest year first. The optional figure links to its original paper. -->
+      <article class="folio-paper" data-topics="efficiency adaptivity multimodal">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2610.07466#page=4" data-figure="SemARC" aria-label="View figure from SemARC">
+          <img src="assets/images/papers/semarc.png" width="1610" height="575" loading="lazy" alt="SemARC trains a model to combine inputs one at a time and a controller to decide what to process next.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2610.07466">Efficient Multimodal Inference through Adaptive Acquisition and Sequential Fusion</a></h3>
+          <p class="authors"><b>Payal Mohapatra*</b>, Haodong Yang*, Yueyuan Sui, Stephen Xia, Benjamin Lundell, Qi Zhu</p>
+          <p class="venue">ICLR 2027 · *Equal contribution</p>
+          <p class="takeaway"><strong>TL;DR</strong> SemARC chooses which input to process next and stops when it has enough evidence to make a prediction.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2610.07466">Abstract</a>
+            <a href="https://arxiv.org/pdf/2610.07466">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="health wearables efficiency adaptivity robustness multimodal time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2610.07499#page=3" data-figure="CARAT" aria-label="View figure from CARAT">
+          <img src="assets/images/papers/carat.png" width="1510" height="605" loading="lazy" alt="CARAT learns how much a model relies on each sensor, then uses that information to handle unreliable signals.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2610.07499">Source-Learned Reliance for Selective Test-Time Adaptation of Multimodal Time Series</a></h3>
+          <p class="authors"><b>Payal Mohapatra*</b>, Yueyuan Sui*, Haodong Yang, Benjamin Lundell, Stephen Xia, Qi Zhu</p>
+          <p class="venue">ICLR 2027 · *Equal contribution</p>
+          <p class="takeaway"><strong>TL;DR</strong> When a wearable sensor gets noisy, CARAT uses what the model learned during training to decide whether to ignore that signal or give it less weight.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2610.07499">Abstract</a>
+            <a href="https://arxiv.org/pdf/2610.07499">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="efficiency adaptivity">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2610.16147#page=3" data-figure="BARTER" aria-label="View figure from BARTER">
+          <img src="assets/images/papers/barter.png" width="1500" height="944" loading="lazy" alt="BARTER removes less useful attention heads and channels and reallocates that capacity to other layers.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2610.16147">BARTER: Compact Dynamic Sparse Training with Standard Dense Kernels</a></h3>
+          <p class="authors">Yueyuan Sui, <b>Payal Mohapatra</b>, Qi Zhu, Stephen Xia</p>
+          <p class="venue">ICLR 2027</p>
+          <p class="takeaway"><strong>TL;DR</strong> BARTER speeds up training by moving capacity between layers while keeping the model compact and using standard dense operations.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2610.16147">Abstract</a>
+            <a href="https://arxiv.org/pdf/2610.16147">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="wearables efficiency multimodal time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2611.11913#page=3" data-figure="CHORD" aria-label="View figure from CHORD">
+          <img src="assets/images/papers/chord.png" width="1500" height="572" loading="lazy" alt="CHORD encodes sensor signals from coarse to fine scales using shared and sensor-specific features.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2611.11913">CHORD: Multi-resolution Compression for Multimodal Time Series</a></h3>
+          <p class="authors">Bibhus Luitel, <b>Payal Mohapatra</b>, Subrata Biswas, Ekata Poudel, Sunwoong Kim, Qi Zhu, Bashima Islam</p>
+          <p class="venue">AAAI 2027</p>
+          <p class="takeaway"><strong>TL;DR</strong> CHORD compresses sensor recordings once so that different models can read the same data at the level of detail they need.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2611.11913">Abstract</a>
+            <a href="https://arxiv.org/pdf/2611.11913">PDF</a>
+            <a href="https://bashlab.github.io/chord_project/">Project page</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="efficiency robustness language-models">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2605.09992#page=1" data-figure="Attention Drift" aria-label="View figure from Attention Drift">
+          <img src="assets/images/papers/attention-drift.png" width="1500" height="451" loading="lazy" alt="A heatmap and line plot show attention shifting from the prompt to newly drafted tokens.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://neurips.cc/virtual/2026/poster/152952">Attention Drift: What Auto-Regressive Speculative Decoding Models Learn</a></h3>
+          <p class="authors">Doğaç Eldenk, <b>Payal Mohapatra</b>, Yigitcan Comlek, Kaan Oktay, Hongyang Zhang, Stephen Xia</p>
+          <p class="venue">NeurIPS 2026 · Main track</p>
+          <p class="takeaway"><strong>TL;DR</strong> As a small model drafts more tokens, it pays less attention to the prompt and more to its own predictions. We found a way to reduce that drift.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2605.09992">Abstract</a>
+            <a href="https://arxiv.org/pdf/2605.09992">PDF</a>
+            <a href="https://github.com/Dogacel/Attention-Drift">Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="speech wearables time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2604.23927#page=2" data-figure="HALo" aria-label="View figure from HALo">
+          <img src="assets/images/papers/halo.png" width="1160" height="847" loading="lazy" alt="Motion sensors on smart glasses track head turns to locate conversation partners around a table.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2604.23927">Towards Localizing Conversation Partners using Head Motion</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, Calvin Murdock, Ali Aroudi, Ishwarya Ananthabhotla, Anjali Menon, Buye Xu, Morteza Khaleghimeybodi</p>
+          <p class="venue">arXiv preprint · April 2026</p>
+          <p class="takeaway"><strong>TL;DR</strong> HALo uses head movements measured by smart glasses to work out who you’re listening to in a noisy room.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2604.23927">Abstract</a>
+            <a href="https://arxiv.org/pdf/2604.23927">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="efficiency adaptivity multimodal">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2604.08971#page=6" data-figure="SentryFuse" aria-label="View figure from SentryFuse">
+          <img src="assets/images/papers/sentryfuse.png" width="1810" height="405" loading="lazy" alt="SentryFuse training and inference on edge devices with different sensors and computing budgets.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2604.08971">Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference</a></h3>
+          <p class="authors">Yueyuan Sui, <b>Payal Mohapatra</b>, Doğaç Eldenk, Haodong Yang, Yiting Zhang, Haoyan Zhang, Qi Zhu, Stephen Xia</p>
+          <p class="venue">arXiv preprint · April 2026</p>
+          <p class="takeaway"><strong>TL;DR</strong> Our method uses the available inputs to decide which attention heads and connections to skip at inference time, without retraining the model.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2604.08971">Abstract</a>
+            <a href="https://arxiv.org/pdf/2604.08971">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2601.21289#page=4" data-figure="TimeSliver" aria-label="View figure from TimeSliver">
+          <img src="assets/images/papers/timesliver.png" width="1600" height="562" loading="lazy" alt="TimeSliver combines a signal and its symbolic representation to show how each segment influences the prediction.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/00c5c0f92581f8b8230c9f349126a73a-Abstract-Conference.html">TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification</a></h3>
+          <p class="authors">Akash Pandey*, <b>Payal Mohapatra*</b>, Wei Chen, Qi Zhu†, Sinan Keten†</p>
+          <p class="venue">ICLR 2026 · *Equal contribution · †Equal advising</p>
+          <p class="takeaway"><strong>TL;DR</strong> TimeSliver shows which parts of a signal support a model’s prediction, which parts argue against it, and by how much.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2601.21289">Abstract</a>
+            <a href="https://arxiv.org/pdf/2601.21289">PDF</a>
+            <a href="https://github.com/pandeyakash23/TimeSliver">Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="efficiency adaptivity robustness multimodal time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2509.25278#page=4" data-figure="MAESTRO" aria-label="View figure from MAESTRO">
+          <img src="assets/images/papers/maestro.png" width="1240" height="967" loading="lazy" alt="MAESTRO routes sensor inputs through symbolic tokenization, adaptive attention and a mixture of experts.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2509.25278">MAESTRO: Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, Yueyuan Sui, Akash Pandey, Stephen Xia, Qi Zhu</p>
+          <p class="venue">NeurIPS 2025 <em>Spotlight</em></p>
+          <p class="takeaway"><strong>TL;DR</strong> MAESTRO learns which sensors to pay attention to, even when some stop reporting.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2509.25278">Abstract</a>
+            <a href="https://arxiv.org/pdf/2509.25278">PDF</a>
+            <a href="https://github.com/payalmohapatra/MAESTRO">Code</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="health speech time-series language-models">
+        <a class="folio-figure" href="https://aclanthology.org/2025.acl-short.56.pdf#page=2" data-figure="Unvoiced speech" aria-label="View figure from Unvoiced speech">
+          <img src="assets/images/papers/silent-speech.png" width="1330" height="823" loading="lazy" alt="An adaptor connects facial muscle signals to a frozen language model for silent speech transcription.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2506.00304">Can LLMs Understand Unvoiced Speech? Exploring EMG-to-Text Conversion with LLMs</a></h3>
+          <p class="authors"><b>Payal Mohapatra*</b>, Akash Pandey*, Xiaoyuan Zhang*, Qi Zhu</p>
+          <p class="venue">ACL 2025 · *Equal contribution</p>
+          <p class="takeaway"><strong>TL;DR</strong> We taught a language model to read silent speech from muscle signals alone, without matching audio recordings.</p>
+          <div class="papers-links">
+            <a href="https://aclanthology.org/2025.acl-short.56/">ACL Anthology</a>
+            <a href="https://arxiv.org/pdf/2506.00304">PDF</a>
+            <a href="https://github.com/payalmohapatra/SilentSpeechLLM">Code</a>
+            <a href="https://youtu.be/khqcMaJVndc">Talk</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="robustness time-series">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2402.05960#page=2" data-figure="PhASER" aria-label="View figure from PhASER">
+          <img src="assets/images/papers/phase.png" width="1620" height="423" loading="lazy" alt="PhASER combines magnitude and phase features for time series classification.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2402.05960">Phase-driven Domain Generalizable Learning for Nonstationary Time Series</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, Lixu Wang, Qi Zhu</p>
+          <p class="venue">TMLR 2025 · TS4H at NeurIPS 2025 <em>Workshop spotlight</em></p>
+          <p class="takeaway"><strong>TL;DR</strong> The timing of a signal’s peaks and troughs helps models recognize the same activity across different people and devices.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2402.05960">Abstract</a>
+            <a href="https://arxiv.org/pdf/2402.05960">PDF</a>
+            <a href="https://openreview.net/forum?id=cb3nwoqLdd">OpenReview</a>
+            <a href="https://openreview.net/forum?id=ZGSS2rNryO">Workshop</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="health wearables multimodal time-series">
+        <a class="folio-figure" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11474982/#pgae421-F1" data-figure="Worker fatigue" aria-label="View figure from Worker fatigue">
+          <img src="assets/images/papers/fatigue.jpg" width="800" height="559" loading="lazy" alt="Wearable sensor placement, manufacturing tasks, fatigue prediction and a worker feedback dashboard.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://doi.org/10.1093/pnasnexus/pgae421">Wearable Network for Multilevel Physical Fatigue Prediction in Manufacturing Workers</a></h3>
+          <p class="authors"><b>Payal Mohapatra*</b>, Vasudev Aravind*, Marisa Bisram, Young-Joong Lee, Hyoyoung Jeong, Katherine Jinkins, Richard Gardner et al.</p>
+          <p class="venue">PNAS Nexus 2024 · *Equal contribution</p>
+          <p class="takeaway"><strong>TL;DR</strong> We combined signals from wearable sensors to predict how physically tired manufacturing workers felt.</p>
+          <div class="papers-links">
+            <a href="https://doi.org/10.1093/pnasnexus/pgae421">Paper</a>
+            <a href="https://github.com/payalmohapatra/WorkerFatigue.git">Code</a>
+            <a href="https://zenodo.org/records/12788571">Data</a>
+            <a href="https://youtu.be/WkZgXNLCUdo" aria-label="Watch video demo of the wearable fatigue study">Watch video</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="speech robustness multimodal">
+        <a class="folio-figure" href="https://www.isca-archive.org/interspeech_2024/mohapatra24_interspeech.pdf#page=2" data-figure="Speech disfluencies" aria-label="View figure from Speech disfluencies">
+          <img src="assets/images/papers/disfluency.png" width="1339" height="603" loading="lazy" alt="Audio and video encoders for detecting speech disfluencies, with two approaches to combining modalities.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://doi.org/10.21437/Interspeech.2024-1458">Missingness-Resilient Video-Enhanced Multimodal Disfluency Detection</a></h3>
+          <p class="authors"><b>Payal Mohapatra*</b>, Shamika Likhite*, Subrata Biswas, Bashima Islam, Qi Zhu</p>
+          <p class="venue">Interspeech 2024 · *Equal contribution <em>Oral presentation</em></p>
+          <p class="takeaway"><strong>TL;DR</strong> Video helped our model detect speech disfluencies from audio even when only part of the recording was on camera.</p>
+          <div class="papers-links">
+            <a href="https://doi.org/10.21437/Interspeech.2024-1458">Paper</a>
+            <a href="https://www.isca-archive.org/interspeech_2024/mohapatra24_interspeech.pdf">PDF</a>
+            <a href="https://github.com/payalmohapatra/Multimodal-Speech-Disfluency">Code</a>
+            <a href="https://figshare.com/articles/dataset/Multimodal_dataset_zip/27216024">Data</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="wearables efficiency">
+        <a class="folio-figure" href="https://arxiv.org/pdf/2408.11346#page=2" data-figure="STEALTHsense" aria-label="View figure from STEALTHsense">
+          <img src="assets/images/papers/glasses.png" width="1149" height="473" loading="lazy" alt="Smart glasses use sensors in the nose pads to detect vibrations from teeth clicks.">
+          <svg class="figure-expand" aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4m4 0h4v4m0 4v4h-4m-4 0H2v-4"/></svg>
+        </a>
+        <div class="citation">
+          <h3><a href="https://arxiv.org/abs/2408.11346">Non-verbal Hands-free Control for Smart Glasses using Teeth Clicks</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, Ali Aroudi, Anurag Kumar, Morteza Khaleghimeybodi</p>
+          <p class="venue">arXiv preprint · August 2024</p>
+          <p class="takeaway"><strong>TL;DR</strong> A small model picks up the vibrations of teeth clicks through sensors in smart glasses, so you can control them without speaking or using your hands.</p>
+          <div class="papers-links">
+            <a href="https://arxiv.org/abs/2408.11346">Abstract</a>
+            <a href="https://arxiv.org/pdf/2408.11346">PDF</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="health wearables time-series">
+        <div class="citation">
+          <h3><a href="https://doi.org/10.1109/TIM.2017.2786677">A Yellow–Orange Wavelength-Based Short-Term Heart Rate Variability Measurement Scheme for Wrist-Based Wearables</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, Preejith Sreeletha Premkumar, Mohanasankar Sivaprakasam</p>
+          <p class="venue">IEEE Transactions on Instrumentation and Measurement (TIM) · 2018</p>
+          <p class="takeaway"><strong>TL;DR</strong> We measured heart rate variability at the wrist using yellow-orange light and compared the results with ECG readings from 20 people in three different postures.</p>
+          <div class="papers-links">
+            <a href="https://ieeexplore.ieee.org/abstract/document/8253824">IEEE Xplore</a>
+          </div>
+        </div>
+      </article>
+      <article class="folio-paper" data-topics="health wearables">
+        <div class="citation">
+          <h3><a href="https://doi.org/10.1109/I2MTC.2017.7969842">A Novel Sensor for Wrist Based Optical Heart Rate Monitor</a></h3>
+          <p class="authors"><b>Payal Mohapatra</b>, S. P. Preejith, Mohanasankar Sivaprakasam</p>
+          <p class="venue">IEEE International Instrumentation and Measurement Technology Conference (I²MTC) · 2017</p>
+          <p class="takeaway"><strong>TL;DR</strong> We built a wrist sensor that uses yellow-orange light at 590 nm to pick up a pulse across a range of skin tones.</p>
+          <div class="papers-links">
+            <a href="https://ieeexplore.ieee.org/abstract/document/7969842">IEEE Xplore</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="awards" aria-labelledby="awards-heading">
+      <div class="section-top" id="selected-recognition"><h2 id="awards-heading">Selected recognition</h2></div>
+      <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+        <symbol id="icon-paper" viewBox="0 0 24 24">
+          <path d="M5 2.5h9l5 5v14H5zM14 3v5h5M8.5 12h7m-7 4h5"/>
+        </symbol>
+        <symbol id="icon-video" viewBox="0 0 24 24">
+          <rect x="2" y="5" width="20" height="14" rx="3.5"/>
+          <path fill="currentColor" stroke="none" d="M10 8.5 16 12l-6 3.5z"/>
+        </symbol>
+        <symbol id="icon-slides" viewBox="0 0 24 24">
+          <path d="M2 4h20M4 4v12h16V4M12 16v3m-4 2 4-2 4 2M8 12l3-3 2 2 3-3"/>
+        </symbol>
+        <symbol id="icon-poster" viewBox="0 0 24 24">
+          <rect x="4" y="2.5" width="16" height="19" rx="1.5"/>
+          <path d="M8 7h8M8 11h3v6H8zM14 11h2m-2 3h2m-2 3h2"/>
+        </symbol>
+        <symbol id="icon-program" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="2"/>
+          <path d="M7 3v4m10-4v4M3 10h18M7 14h3m4 0h3M7 17h3"/>
+        </symbol>
+        <symbol id="icon-profile" viewBox="0 0 24 24">
+          <circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 6.5 0 0 1 15 0z"/>
+        </symbol>
+        <symbol id="icon-press" viewBox="0 0 24 24">
+          <path d="M4 20a2 2 0 0 0 2-2V4h16v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8h4M10 8h8m-8 4h3v4h-3zm6 0h2m-2 4h2"/>
+        </symbol>
+        <symbol id="icon-award" viewBox="0 0 24 24">
+          <circle cx="12" cy="9" r="6.5"/><path d="m8 14-2 7 6-2.5 6 2.5-2-7M9.5 9l1.8 1.8 3.4-3.6"/>
+        </symbol>
+      </svg>
+      <ul class="recognition-list">
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <p><strong>Best Computer Engineering PhD Thesis Award</strong>, Northwestern University</p>
+            <div class="resource-links">
+              <a href="https://www.mccormick.northwestern.edu/electrical-computer/news-events/news/articles/2026/2026-ece-annual-award-winners.html"><svg aria-hidden="true" width="22" height="22"><use href="#icon-award"/></svg><span>Award announcement</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026">2026</time>
+          <div>
+            <p><strong>ML and Systems Rising Star</strong>, MLCommons</p>
+            <div class="resource-links">
+              <a href="https://mlcommons.org/2026/05/2026-rising-stars/"><svg aria-hidden="true" width="22" height="22"><use href="#icon-award"/></svg><span>MLCommons</span></a>
+              <a class="press" href="https://www.mccormick.northwestern.edu/electrical-computer/news-events/news/articles/2026/phd-alums-mohapatra-and-cruz-selected-for-mlcommons-rising-stars.html"><svg aria-hidden="true" width="22" height="22"><use href="#icon-press"/></svg><span>Northwestern News</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div><p><strong>Terminal Year Fellowship</strong>, Northwestern University</p></div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <p><strong>Invited talk on robust machine learning for time series</strong>, Real-Time Communications Conference, Illinois Institute of Technology</p>
+            <div class="resource-links">
+              <a href="https://www.rtc-conference.com/2025/presentation/?hid=394"><svg aria-hidden="true" width="22" height="22"><use href="#icon-program"/></svg><span>Program</span></a>
+              <a class="video" href="https://www.youtube.com/watch?v=Ynjroddc8Kw&amp;list=PLpKNVpFmUKiNO71_dRp1h43h2GFCJPQ9S" aria-label="Watch video of the RTC talk"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+              <a class="materials" href="files/Mohapatra-RobustML_v2.pdf" aria-label="RTC talk slides, PDF"><svg aria-hidden="true" width="22" height="22"><use href="#icon-slides"/></svg><span>Slides</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <div>
+            <p><strong>Lightning talk on machine learning for imperfect time series</strong>, CoDEx, Northwestern University</p>
+            <div class="resource-links">
+              <a href="https://codex.northwestern.edu/program/lightning-talks/"><svg aria-hidden="true" width="22" height="22"><use href="#icon-program"/></svg><span>Program</span></a>
+              <a class="video" href="https://youtu.be/E9ADR7OQ6Vk" aria-label="Watch video of the CoDEx lightning talk"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <div>
+            <p><strong>EECS Rising Star</strong>, MIT</p>
+            <div class="resource-links">
+              <a href="https://risingstars-eecs.mit.edu/participants/payal-mohapatra/"><svg aria-hidden="true" width="22" height="22"><use href="#icon-profile"/></svg><span>MIT profile</span></a>
+              <a class="press" href="https://www.mccormick.northwestern.edu/electrical-computer/news-events/news/articles/2024/phd-student-payal-mohapatra-selected-for-eecs-rising-stars-workshop.html"><svg aria-hidden="true" width="22" height="22"><use href="#icon-press"/></svg><span>Northwestern News</span></a>
+              <a class="video" href="https://youtube.com/shorts/OGLrQtyFE0E?feature=share" aria-label="Watch video from EECS Rising Stars"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+              <a class="materials" href="https://github.com/payalmohapatra/payalmohapatra.github.io/blob/master/files/Research_BirdsEye_final.pdf" aria-label="EECS Rising Stars slides, PDF"><svg aria-hidden="true" width="22" height="22"><use href="#icon-slides"/></svg><span>Slides</span></a>
+              <a class="materials" href="https://github.com/payalmohapatra/payalmohapatra.github.io/blob/master/files/Research_Poster_Portrait_one_slide_final.pdf" aria-label="EECS Rising Stars poster, PDF"><svg aria-hidden="true" width="22" height="22"><use href="#icon-poster"/></svg><span>Poster</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2024">2024</time>
+          <div>
+            <p><strong>Wearable sensors and worker fatigue</strong>, coverage of our <a href="https://doi.org/10.1093/pnasnexus/pgae421">PNAS Nexus paper</a></p>
+            <div class="press-links">
+              <svg aria-hidden="true" width="22" height="22"><use href="#icon-press"/></svg>
+              <a href="https://www.popsci.com/technology/worker-fatigue-sensors/">Popular Science</a>
+              <a href="https://techxplore.com/news/2024-10-wearable-sensors-track-fatigue-factory.html">Tech Xplore</a>
+              <a href="https://www.msn.com/en-us/health/other/wearable-sensors-can-continuously-track-fatigue-in-factory-workers/ar-AA1siMTR">MSN</a>
+              <a href="https://www.news-medical.net/news/20241015/Innovative-system-tracks-physical-fatigue-among-workers-in-manufacturing-settings.aspx">News-Medical</a>
+              <a href="https://tech.yahoo.com/wearables/articles/wearable-sensors-monitor-factory-worker-185312026.html">Yahoo Tech</a>
+              <a href="https://www.mccormick.northwestern.edu/news/articles/2024/10/improving-the-occupational-health-of-manufacturing-workers/">Northwestern</a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <p><strong>Top performer</strong>, Computational Paralinguistics Challenge (ComParE), ACM Multimedia</p>
+            <div class="resource-links">
+              <a href="https://arxiv.org/abs/2308.14359"><svg aria-hidden="true" width="22" height="22"><use href="#icon-paper"/></svg><span>Paper</span></a>
+              <a class="video" href="https://youtu.be/diUEnNs33y0" aria-label="Watch video of the ACM Multimedia presentation"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2023">2023</time>
+          <div>
+            <p><strong>Third place</strong>, e-Prevention Signal Processing Grand Challenge, ICASSP</p>
+            <div class="resource-links">
+              <a href="https://ieeexplore.ieee.org/abstract/document/10097005"><svg aria-hidden="true" width="22" height="22"><use href="#icon-paper"/></svg><span>Paper</span></a>
+              <a class="video" href="https://youtu.be/KRNR4HT8ro4" aria-label="Watch video of the ICASSP presentation on wearable sensing"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2021">2021</time>
+          <div>
+            <p><strong>Best Research Video</strong> for Privacy Aware Speech Therapy, Design Automation Conference Young Fellowship</p>
+            <div class="resource-links">
+              <a class="video" href="https://www.youtube.com/watch?v=wM3RPnj7sVY" aria-label="Watch video about Privacy Aware Speech Therapy"><svg aria-hidden="true" width="22" height="22"><use href="#icon-video"/></svg><span>Watch video</span></a>
+              <a class="materials" href="https://www.dropbox.com/s/ozbpyp5pgv2he5a/PAST_Poster_Payal.pdf?dl=0" aria-label="Privacy Aware Speech Therapy poster, PDF"><svg aria-hidden="true" width="22" height="22"><use href="#icon-poster"/></svg><span>Poster</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2018">2018</time>
+          <div>
+            <p><strong>Best Paper Award</strong>, IEEE WINTECHCON</p>
+            <div class="resource-links">
+              <a href="https://www.facebook.com/AnalogDevicesInc/posts/congratulations-to-payal-mohapatra-kneeling-left-on-her-award-for-best-paper-at-/2080443635312168/"><svg aria-hidden="true" width="22" height="22"><use href="#icon-award"/></svg><span>Analog Devices</span></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <time datetime="2017">2017</time>
+          <div>
+            <p><strong>Winning team</strong>, Anveshan University Design Fellowship, Analog Devices</p>
+            <div class="resource-links">
+              <a href="https://www.vidyavision.com/news/anveshan-2016-17-winners-awarded-by-analog-devices-inc"><svg aria-hidden="true" width="22" height="22"><use href="#icon-award"/></svg><span>Fellowship</span></a>
+              <a class="press" href="https://www.indiatoday.in/education-today/news/story/anveshan-2016-983950-2017-06-21"><svg aria-hidden="true" width="22" height="22"><use href="#icon-press"/></svg><span>India Today</span></a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <aside id="affiliations" aria-labelledby="affiliation-heading">
+      <h2 id="affiliation-heading">Where I’ve studied and worked</h2>
+      <ul class="marks">
+        <li><a class="iitm" href="https://www.iitm.ac.in/"><img loading="lazy" src="assets/images/marks/iitm-color.png" alt="IIT Madras"></a></li>
+        <li><a class="analog" href="https://www.analog.com/"><img loading="lazy" src="assets/images/marks/analog-color.svg" alt="Analog Devices"></a></li>
+        <li><a class="northwestern" href="https://www.northwestern.edu/"><img loading="lazy" src="assets/images/marks/northwestern.svg" alt="Northwestern University"></a></li>
+        <li><a class="meta" href="https://www.meta.com/emerging-tech/"><img loading="lazy" src="assets/images/marks/meta.svg" alt="Meta Reality Labs"></a></li>
+        <li><a class="merl" href="https://www.merl.com/"><img loading="lazy" src="assets/images/marks/merl.png" alt="Mitsubishi Electric Research Laboratories"></a></li>
+      </ul>
+      <h2 id="collab-heading">Research collaborations</h2>
+      <ul class="marks collab-marks" aria-labelledby="collab-heading">
+        <li><a class="boeing" href="https://www.boeing.com/"><img loading="lazy" src="assets/images/marks/boeing.svg" alt="Boeing"></a></li>
+        <li><a class="deere" href="https://www.deere.com/en-us"><img loading="lazy" src="assets/images/marks/deere.svg" alt="John Deere"></a></li>
+        <li><a class="umass" href="https://www.umass.edu/"><img loading="lazy" src="assets/images/marks/umass.svg" alt="UMass Amherst"></a></li>
+        <li><a class="wpi" href="https://www.wpi.edu/"><img loading="lazy" src="assets/images/marks/wpi.svg" alt="Worcester Polytechnic Institute (WPI)"></a></li>
+        <li><a class="kaist" href="https://www.kaist.ac.kr/en/"><img loading="lazy" src="assets/images/marks/kaist.gif" alt="KAIST"></a></li>
+        <li><a class="dartmouth" href="https://home.dartmouth.edu/"><img loading="lazy" src="assets/images/marks/dartmouth.svg" alt="Dartmouth College"></a></li>
+      </ul>
+    </aside>
+    <footer>
+      <a href="mailto:payal.mohapatra@arm.com">Email Payal</a>
+      <details class="credits">
+        <summary>Figure and logo credits</summary>
+        <p>Figures come from the papers listed above. Each figure links to its source. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11474982/#pgae421-F1">Worker fatigue study</a> © Mohapatra et al., 2024, <em>PNAS Nexus</em>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+        <p><a href="https://www.iitm.ac.in/themes/custom/iitm/assets/images/iitm_logo.png">IIT Madras seal</a> from the Indian Institute of Technology Madras.</p>
+        <p>Other marks from <a href="https://wiki.analog.com/lib/tpl/analog2014/assets/images/adi-logo.svg">Analog Devices</a>, <a href="https://commons.wikimedia.org/wiki/File:Northwestern_University_wordmark.svg">Northwestern</a>, <a href="https://commons.wikimedia.org/wiki/File:Meta_Platforms_Inc._logo.svg">Meta</a> and <a href="https://github.com/merlresearch">MERL</a>.</p>
+        <p>Collaborator marks from <a href="https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg">Boeing</a>, <a href="https://en.wikipedia.org/wiki/File:John_Deere_Logo_–_Flat_2_Color.svg">John Deere</a>, <a href="https://commons.wikimedia.org/wiki/File:UMass_Amherst_Shortform_Wordmark.svg">UMass Amherst</a>, <a href="https://commons.wikimedia.org/wiki/File:WPI_wordmark.svg">WPI</a>, <a href="https://www.kaist.ac.kr/en/html/kaist/011901.html">KAIST</a> and <a href="https://commons.wikimedia.org/wiki/File:Dartmouth_College_wordmark.svg">Dartmouth</a>.</p>
+      </details>
+      <a href="#about">Back to top ↑</a>
+    </footer>
+  </main>
+  <dialog id="figure-viewer" aria-labelledby="figure-title">
+    <div class="viewer-top">
+      <h2 id="figure-title"></h2>
+      <form method="dialog">
+        <button type="submit" aria-label="Close figure" autofocus>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m4 4 12 12M16 4 4 16"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure detail"></div>
+    <div class="viewer-actions">
+      <button type="button" class="zoom-figure" aria-pressed="false">Zoom in</button>
+      <a id="figure-source" target="_blank" rel="noopener">Open original paper ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>

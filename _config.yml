@@ -10,8 +10,8 @@ locale                   : "en-US"
 title                    : "Payal Mohapatra"
 title_separator          : "-"
 name                     : &name "Payal Mohapatra"
-description              : &description "PhD Candidate at Northwestern University"
-url                      : https://payalmohapatra.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Payal Mohapatra’s research, selected publications, news and awards."
+url                      : https://www.payalmohapatra.me
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "payalmohapatra/payalmohapatra.github.io"
 teaser                   :  "NU_summer.jpg"# filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -87,7 +87,7 @@ author:
   employer         :
   # pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=7ukGcz0AAAAJ&hl=nl"
-  email            : "payal.mohapatra@northwestern.edu"
+  email            : "payal.mohapatra@arm.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   github           : "payalmohapatra"
   linkedin         : "payal-mohapatra"
@@ -104,6 +104,14 @@ include:
   - _pages
   - files
 exclude:
+  - _Archive
+  - _Previews
+  - agent_convs
+  - .vscode
+  - tests
+  - _pages/about.md
+  - _pages/publications.md
+  - _pages/beyond_academics.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

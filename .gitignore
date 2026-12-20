@@ -1,2 +1,12 @@
 _site/
+/_Previews/
+/_Archive/
+/agent_convs/
+/.vscode/
+.DS_Store
+.jekyll-cache/
+.sass-cache/
+.bundle/
+node_modules/
+vendor/bundle/
 

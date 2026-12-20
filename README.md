@@ -1,3 +1,18 @@
+# Payal Mohapatra
+
+Open `index.html` directly for the homepage. It shares the theme and navigation with `beyond_academics/index.html` using `assets/css/journal.css` and `assets/js/journal.js`. The remaining legacy pages still use Jekyll.
+
+- Edit the bio, portrait and contact links in the `about` section.
+- List each selected paper once in `publications`, newest year first. Give it space-separated `data-topics` for its design goals (`efficiency`, `robustness`, `adaptivity`), modalities and data (`multimodal`, `time-series`, `speech`) and application domains (`health`, `wearables`, `language-models`). Use `adaptivity` when the system changes which inputs or computational resources it uses during inference or training. Readers can select one topic at a time and click it again to show all papers.
+- Use a complete original figure in `assets/images/papers/`. Link its `folio-figure` element to the figure in the paper, set `data-figure` to the short paper name, and give the image descriptive alt text. Omit the element for a text-only entry.
+- Add dated News entries at the top of the scrolling list. Use `YYYY-MM` for the `datetime` attribute.
+- Recognition shows all entries. Inside `resource-links`, add the class `video` for recordings, `materials` for slides or posters, and `press` for media coverage. Other resources use blue.
+- The old About and Publications addresses forward to homepage sections. Beyond Academics uses its original URL. The corresponding Markdown sources are retained for reference and excluded from generation.
+
+Run `python3 tests/check_home.py` to check both pages, links and publication filters. Keep personal drafts and backups outside the published files.
+
+## Original template documentation
+
 A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
 
 I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.

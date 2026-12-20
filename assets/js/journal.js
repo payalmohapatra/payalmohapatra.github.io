@@ -2,28 +2,24 @@
   const root = document.documentElement;
   const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
 
-  function remember(key, value) {
-    try {
-      localStorage.setItem(key, value);
-    } catch {
-      // Preferences still work for this visit when storage is blocked.
-    }
+  let preference;
+  try {
+    const saved = localStorage.getItem('journal-theme');
+    if (saved === 'light' || saved === 'dark') preference = saved;
+  } catch {
+    // Use the device palette until a choice is made.
   }
 
   function applyTheme() {
-    const theme = root.dataset.theme;
-    const dark = theme === 'dark' || (theme === 'auto' && systemTheme.matches);
-    root.dataset.dark = dark ? 'yes' : 'no';
+    const theme = preference || (systemTheme.matches ? 'dark' : 'light');
+    root.dataset.theme = theme;
+    root.dataset.dark = theme === 'dark' ? 'yes' : 'no';
+    for (const button of document.querySelectorAll('#appearance-menu [data-paint]')) {
+      button.setAttribute('aria-pressed', button.dataset.paint === theme);
+    }
   }
 
-  // Set the palette before the stylesheet loads to avoid a flash of the wrong theme.
-  try {
-    const choice = localStorage.getItem('journal-theme');
-    if (['light', 'dark', 'auto'].includes(choice)) root.dataset.theme = choice;
-    root.dataset.figures = localStorage.getItem('journal-figures') === 'no' ? 'no' : 'yes';
-  } catch {
-    root.dataset.figures = 'yes';
-  }
+  // Apply the palette before loading the stylesheet.
   applyTheme();
   systemTheme.addEventListener('change', applyTheme);
 
@@ -36,30 +32,20 @@
     const menuButton = document.querySelector('.section-toggle');
     const themeButton = document.querySelector('.theme-button');
     const menu = document.querySelector('#appearance-menu');
-    const themes = menu.querySelectorAll('[data-paint]');
-    const figures = menu.querySelector('.fig-toggle');
-
-    function updatePreferences() {
-      applyTheme();
-      for (const choice of themes) {
-        choice.setAttribute('aria-pressed', choice.dataset.paint === root.dataset.theme);
-      }
-      figures?.setAttribute('aria-pressed', root.dataset.figures === 'yes');
-    }
-    for (const choice of themes) {
+    applyTheme();
+    for (const choice of menu.querySelectorAll('[data-paint]')) {
       choice.addEventListener('click', () => {
-        root.dataset.theme = choice.dataset.paint;
-        remember('journal-theme', root.dataset.theme);
-        updatePreferences();
+        preference = choice.dataset.paint;
+        applyTheme();
+        try {
+          localStorage.setItem('journal-theme', preference);
+        } catch {
+          // The choice still works on this page if storage is blocked.
+        }
+        closeMenus();
+        themeButton.focus({preventScroll: true});
       });
     }
-    figures?.addEventListener('click', () => {
-      root.dataset.figures = root.dataset.figures === 'yes' ? 'no' : 'yes';
-      remember('journal-figures', root.dataset.figures);
-      updatePreferences();
-      updateLocation();
-    });
-    updatePreferences();
 
     function closeMenus() {
       menu.hidden = true;

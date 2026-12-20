@@ -200,7 +200,7 @@ button {
   position: absolute;
   top: 100%;
   right: 0;
-  width: 190px;
+  width: 120px;
   background: var(--paper);
   border: 1px solid var(--rule);
   box-shadow: 0 6px 20px #17170e16;
@@ -217,12 +217,6 @@ button {
   color: var(--ink);
   font-size: 14px;
   min-height: 40px;
-}
-
-#appearance-menu .fig-toggle {
-  border-top: 1px solid var(--rule);
-  margin-top: 3px;
-  padding-top: 11px;
 }
 
 #appearance-menu button[aria-pressed=true]::after {
@@ -471,11 +465,7 @@ html:has(#figure-viewer[open]) { overflow: hidden; }
   max-height: none;
 }
 
-:root[data-figures=no] .folio-figure {
-  display: none;
-}
-
-:root[data-figures=no] .folio-paper,.folio-paper:not(:has(.folio-figure)) {
+.folio-paper:not(:has(.folio-figure)) {
   grid-template-columns: 1fr;
 }
 

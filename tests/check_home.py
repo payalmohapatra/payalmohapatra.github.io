@@ -85,12 +85,15 @@ class HomepageTests(unittest.TestCase):
             self.assertEqual(dest.fragment, section)
             self.assertIn(section, self.home.values("id"))
 
-    def test_notion_links(self):
+    def test_beyond_academics_links(self):
         original = (ROOT / "_pages/beyond_academics.md").read_text(encoding="utf-8")
-        links = re.findall(r"\((https://[^)]+\.notion\.(?:so|site)/[^)]+)\)", original)
-        self.assertEqual(len(links), 3)
-        for link in links:
-            self.assertIn(link, self.personal.values("href"))
+        links = re.findall(r"\]\((https://[^)]+)\)", original)
+        # The old Google Podcasts links now lead to a shutdown notice.
+        expected = [url for url in links if urlsplit(url).netloc != "podcasts.google.com"]
+        expected.extend(["https://www.hubermanlab.com/podcast",
+                         "https://shows.acast.com/the-robot-brains"])
+        restored = [e["href"] for e in self.personal.sections["beyond-academics"] if "href" in e]
+        self.assertCountEqual(restored, expected)
 
     def test_contact_links(self):
         config = (ROOT / "_config.yml").read_text(encoding="utf-8")
